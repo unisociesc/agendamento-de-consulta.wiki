@@ -3,18 +3,18 @@
 # Agendamento de Consulta
 
 ## Professores Coordenadores:
-Adiel Seffrin
+Adiel Seffrin 
 Claudinei Dias
 
 ## Estudantes:
 Alexandre CAETANO 
-Carlos Eduardo Chierighini deSIQUEIRA
-Vinícius Nestor FEITEN
-Fabio teidi ozaki JUNIOR
-Gabriel Helko MEYER
-Jéssica Yohana Otto
-João Guilherme Alegre VOGELSANGER
-Luan Marcos VALÉRIO
+Carlos Eduardo Chierighini deSIQUEIRA 
+Vinícius Nestor FEITEN 
+Fabio teidi ozaki JUNIOR 
+Gabriel Helko MEYER 
+Jéssica Yohana Otto 
+João Guilherme Alegre VOGELSANGER 
+Luan Marcos VALÉRIO 
 
 # Introdução
 
