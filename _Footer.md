@@ -28,58 +28,6 @@ Luan Marcos VALÉRIO
 
 **Índice**
 
-[Introdução 3](# __RefHeading___ Toc109_1220190143)
-
-[O Projeto 4](# __RefHeading___ Toc111_1220190143)
-
-[Decidido nas primeiras semanas 4](# __RefHeading___ Toc1263_1645122794)
-
-[Informatização da clínica escola 4](# __RefHeading___ Toc1265_1645122794)
-
-[Papéis: 5](# __RefHeading___ Toc1267_1645122794)
-
-[Variáveis e tabelas 5](# __RefHeading___ Toc1269_1645122794)
-
-[Restrições 5](# __RefHeading___ Toc1271_1645122794)
-
-[Entrevista com Caio Sestilie 7](# __RefHeading___ Toc1273_1645122794)
-
-[PHP 8](# __RefHeading___ Toc519_3560000345)
-
-[JavaScript 9](# __RefHeading___ Toc521_3560000345)
-
-[Configuração 10](# __RefHeading___ Toc113_1220190143)
-
-[Instalação 10](# __RefHeading___ Toc115_1220190143)
-
-[Iniciando uma Consulta 12](# __RefHeading___ Toc1471_2667092190)
-
-[Visão do Usuário do Sistema 15](# __RefHeading___ Toc1473_2667092190)
-
-[Códigos do Projeto 19](# __RefHeading___ Toc117_1220190143)
-
-[config.php 19](# __RefHeading___ Toc119_1220190143)
-
-[application\config\config.php 19](# __RefHeading___ Toc834_33748244)
-
-[application\config\constants.php 19](# __RefHeading___ Toc836_33748244)
-
-[application\config\databese.php 20](# __RefHeading___ Toc838_33748244)
-
-[application\config\routes.php 20](# __RefHeading___ Toc840_33748244)
-
-[application\controller\Appointments.php 20](# __RefHeading___ Toc842_33748244)
-
-[application\controller\Backend\_api.php 20](# __RefHeading___ Toc844_33748244)
-
-[application\controller\Backend.php 20](# __RefHeading___ Toc846_33748244)
-
-[application\controller\Consents.php 20](# __RefHeading___ Toc1259_33748244)
-
-[application\controller\Console.php 20](# __RefHeading___ Toc1261_33748244)
-
-[Implementações futuras 21](# __RefHeading___ Toc1263_33748244)
-
 1.
 #
 
