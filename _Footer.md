@@ -10,7 +10,7 @@ Claudinei Dias
 
 Estudantes:
 
-Alexandre CAETANO
+Alexandre Caetano
 
 Gabriel Helko MEYER
 
@@ -90,15 +90,15 @@ Cursos: idCurso, Nome
 
 Admin: idAdmin, Nome, Data\_Nasc, Curso\_id
 
-Consulta: idConsulta, Horario, ala, AlunoMedico\_id, Paciente\_id, Diagnostico, Tratamento, Descricao, Emergencia, Arquivos, Triagem\_id, Ala\_id
+Consulta: idConsulta, Horario, ala, AlunoProfissional\_id, Paciente\_id, Diagnostico, Tratamento, Descricao, Emergencia, Arquivos, Triagem\_id, Ala\_id
 
 Ala\_Medica: idAla, Nome, Espaco
 
-Aluno\_Medico: idAlunoMedico, Nome, Data\_Nasc, Especialidade, Historico\_Consulta
+Aluno\_Profissional: idAlunoProfissional, Nome, Data\_Nasc, Especialidade, Historico\_Consulta
 
 Paciente: idPaciente, Nome, Data\_Nasc, Historico\_Consulta, Sintomas
 
-Triagem: idTriagem, AlunoMedico\_id, Paciente\_id, Horario, Diagnostico
+Triagem: idTriagem, AlunoProfissional\_id, Paciente\_id, Horario, Diagnostico
 
 Portuario: idPortuario, Paciente\_id, Relatorio, Arquivos, Especialidade
 
@@ -112,7 +112,7 @@ Deve ser respeitado o limite de consulta por ala
 
 O Aluno/Médico deve ter informações do paciente apenas da especialidade dele.
 
-Um Relatório deve ser criado a partir da consulta, reunindo as informações do horário, o Aluno/Médico que atendeu, triagem, diagnóstico, tratamento e descrição, além de imagens de raio-x e afins, esse relatório deve ser montado automaticamente pelo sistema.
+Um Relatório deve ser criado a partir da consulta, reunindo as informações do horário, o Aluno/Médico que atendeu, triagem, diagnóstico, tratamento e descrição, além de imagens de raio-X e afins, esse relatório deve ser montado automaticamente pelo sistema.
 
 Protótipo das classes do projeto antes de serem modificados.
 
@@ -133,15 +133,15 @@ Entrevista ocorrida dia 19 de maio, ás 19:30, sobre o que era esperado do proje
 1. Para cada tipo de atendimento, há mais de uma sala para atender.
 2. Para cada curso, pode haver mais de uma pessoa para atender, podendo ter mais de um para o mesmo horário.
 3. Ter uma tabela para consultórios, além do tipo de consulta.
-4. Nutrição, quatro cunsultórios, de 1 a 4 profisionais atendendo em certos horários.
-5. Cadastrar estágiário, ter seu supervisor no momento, sendo que o estágiario pode ter seus horarios de atendimento e seu supervisor pode ver sua agenda, podendo gerar um relatório do supervisor sobre o tempo que ele monitorou o estágiario.
+4. Nutrição, quatro consultórios, de 1 a 4 profissionais atendendo em certos horários.
+5. Cadastrar estagiário, ter seu supervisor no momento, sendo que o estagiário pode ter seus horários de atendimento e seu supervisor pode ver sua agenda, podendo gerar um relatório do supervisor sobre o tempo que ele monitorou o estagiário.
 6. Criar uma assinatura eletrônica para o supervisor.
 7. Gostou do cartão de agendamento.
 8. Confirmação do agendamento por email ou telefone, cópia do agendamento para email.
-9. Gera comfirmação para secretária quando um usuário confirma a consulta.
+9. Gera confirmação para secretária quando um usuário confirma a consulta.
 10. Estudar utilizar recurso de push.
 11. Fazer caminho para a recepcionista fazer o agendamento.
-12. Fazer campo perioxidade(periodos, 1 dia, semanas, mês).
+12. Fazer campo periodicidade(períodos, 1 dia, semanas, mês).
 
 # PHP
 
