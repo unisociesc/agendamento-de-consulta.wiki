@@ -28,15 +28,10 @@ Luan Marcos VALÉRIO
 
 **Índice**
 
-1.
-#
-
-1.
 # Introdução
 
 O Projeto de Extensão: Estúdio de Desenvolvimento de Softwares e Jogos é sobre como podemos facilitar e padronizar o agendamento de consultas de uma Clínica Escola usando um software web com extensão mobile. O projeto ajuda a cadastrar consultas, pacientes, médicos, consultórios, onde pode ter mais de uma sala de atendimento, auxilia no cadastro de triagens, o software também auxilia na consulta a hora marcada, enviando e-mail ou WhatsApp ao paciente, ao prontuário do paciente, ao relatório de cada consulta, administrar as salas de atendimento, quais estão livres e em quais horários estão livres, os médicos disponíveis em cada horário, alterar o horário da consulta do paciente, assim como cancelar a consulta.
 
-1.
 # O Projeto
 
 Para atingir os objetivos do projeto, realizou-se estudos dos melhores caminhos para a realização do projeto proposto. O primeiro foi a realização de quadros no Trello e GitHub para a organização do grupo ao longo do projeto.
@@ -55,10 +50,8 @@ Endereço trello: [https://trello.com/b/g8IRUH3D/agendamento-de-consulta](https:
 
 Endereço GitHub: [https://github.com/unisociesc/agendamento-de-consulta/projects/1](https://github.com/unisociesc/agendamento-de-consulta/projects/1)
 
-  1.
 ## Decidido nas primeiras semanas
 
-    1.
 ### Informatização da clínica escola
 
 - Diversos cursos atendendo no mesmo espaço
@@ -89,7 +82,6 @@ Endereço GitHub: [https://github.com/unisociesc/agendamento-de-consulta/project
 
 \* O aluno não pode ter acesso ao histórico total do paciente, somente no curso dele.
 
-    1.
 ### Papéis:
 
 \* Coordenador (admin) pode tudo
@@ -102,7 +94,6 @@ Endereço GitHub: [https://github.com/unisociesc/agendamento-de-consulta/project
 
 \* Paciente: cadastro e agendamento. Histórico de prescrições.
 
-    1.
 ### Variáveis e tabelas
 
 Cursos: idCurso, Nome
@@ -121,7 +112,6 @@ Triagem: idTriagem, AlunoMedico\_id, Paciente\_id, Horario, Diagnostico
 
 Portuario: idPortuario, Paciente\_id, Relatorio, Arquivos, Especialidade
 
-    1.
 ### Restrições
 
 Acesso a informação dos pacientes apenas local.
@@ -146,7 +136,6 @@ Representação de um usuário usando o sistema.
 
 _Figura ![](RackMultipart20210630-4-11du3mw_html_348398790b1b6e97.png) 2: Usuário Karen fictício usando o sistema._
 
-1.
 # Entrevista com Caio Sestilie
 
 Entrevista ocorrida dia 19 de maio, ás 19:30, sobre o que era esperado do projeto e restrições e funcionalidades que ele teria que possuir.
@@ -164,7 +153,6 @@ Entrevista ocorrida dia 19 de maio, ás 19:30, sobre o que era esperado do proje
 11. Fazer caminho para a recepcionista fazer o agendamento.
 12. Fazer campo perioxidade(periodos, 1 dia, semanas, mês).
 
-1.
 # PHP
 
 É um acrônimo recursivo para Hipertext Preprocessor (Pré-processador de Hipertexto), é uma linguagem de desenvolvimento de uso geral, principalmente utilizada no desenvolvimento Web embutida em um HTML.
@@ -175,11 +163,10 @@ Suas vantagens são código aberto, suporte avançado, portabilidade do software
 
 _Figura ![](RackMultipart20210630-4-11du3mw_html_a6027a4de2f8986f.png) 3: Exemplo de código PHP retirado e editado do site [https://www.php.net/manual/pt\_BR/intro-whatis.php](https://www.php.net/manual/pt_BR/intro-whatis.php)_
 
-Para mais infirmação acessar o [Manual do PHP](https://www.php.net/manual/pt_BR/index.php).
+Para mais informação acessar o [Manual do PHP](https://www.php.net/manual/pt_BR/index.php).
 
 Para Download, [https://www.php.net/downloads](https://www.php.net/downloads)
 
-1.
 # JavaScript
 
 É uma Linguagem Orientada a Objeto Multiplataforma com Tipagem Dinâmica e Fraca, a parte de Orientada a Objeto significa que toda classe da aplicação é um objeto, com seus métodos, funções e variáveis, que possui o objetivo de transformar a aplicação antes uma estrutura sólida e grande em pequenos módulos conectados por instâncias, isso torna o código mais legível e permite mais fácil manutenção.
@@ -196,7 +183,6 @@ _Figura ![](RackMultipart20210630-4-11du3mw_html_8b9f94e0041dff7e.png) 4: Exempl
 
 Para mais informações, acessar o [Site Oficial](https://www.javascript.com/).
 
-1.
 # Configuração
 
 Para clonar a aplicação e executar ela na sua máquina, será necessário o [GIT](https://git-scm.com/), [Node.js](https://nodejs.org/en/download/) (ao qual já vem com [npm](https://www.npmjs.com/)) e [Composer](https://getcomposer.org/), após a instalação de todos, no GIT, insira:
@@ -209,7 +195,6 @@ No primeiro comando, clona o repositório, no segundo coloca o prompt no reposit
 
 Obs.: Caso esteja usando um terminal de comando Linux no Windows, de uma olhada [nesse tutorial](https://www.howtogeek.com/261575/how-to-run-graphical-linux-desktop-applications-from-windows-10s-bash-shell/) para utilizar a aplicação gráfica do Linux no Windows, você também pode usar o Node para executar os comandos.
 
-1.
 # Instalação
 
 Você vai precisar seguir alguns passos para a instalação da aplicação no seu servidor.
@@ -229,7 +214,6 @@ _Figura ![](RackMultipart20210630-4-11du3mw_html_cd804cb95557173d.png) 7: Partes
 
 Com isso, você já pode executar a aplicação. Você pode baixar a última versão do Easy!Appointments [aqui](https://easyappointments.org/), caso tenha dificuldade na instalação ou utilização, acesse o grupo [Oficial de Supote](https://groups.google.com/forum/#!forum/easy-appointments), caso encontre um erro e queira relatar, acesse a [página de problemas](https://github.com/alextselegidis/easyappointments/issues).
 
-1.
 # Iniciando uma Consulta
 
 Aqui será demonstrado o passo a passo para marcar uma consulta.
@@ -270,7 +254,6 @@ _Figura ![](RackMultipart20210630-4-11du3mw_html_c5494f4f8c551514.png) 12: Tela 
 
 _Figura ![](RackMultipart20210630-4-11du3mw_html_27a22ec7d825d925.png) 13: Mensagem de consulta marcada com sucesso._
 
-1.
 # Visão do Usuário do Sistema
 
 Para entrar no sistema, clique no botão Login, na parte inferior a direita da página, um pouco abaixo do botão seguinte.
@@ -319,12 +302,10 @@ Menu de definições, onde administradores poderão alterar opções do programa
 
 _Figura ![](RackMultipart20210630-4-11du3mw_html_d63bb012a44e9dd6.png) 20: Menu de Definições._
 
-1.
 # Códigos do Projeto
 
 Aqui será demonstrado alguns códigos do projetos e suas funcionalidades
 
-  1.
 ## config.php
 
 ![](RackMultipart20210630-4-11du3mw_html_d49454542764d100.gif)
@@ -339,52 +320,42 @@ _Figura ![](RackMultipart20210630-4-11du3mw_html_8314535231fbe872.png) 22: Confi
 
 Configurações do banco de dados, DB\_HOST indica o software de banco utilizado, o DB\_NAME indica o banco de dados onde está às tabelas utilizadas, DB\_USERNAME é o login do usuário do banco de dados e DB\_PASSWORD sua senha, essa configuração permite o software acessar o banco de dados para fazer os CRUD.
 
-  1.
 ## application\config\config.php
 
 Arquivo onde é feita a configuração do software, linguagens a utilizar, tipo de caracteres aceito na url, diretório de erros, formato da data, etc.
 
-  1.
 ## application\config\constants.php
 
 Começando na linha 48, define constantes que serão utilizadas ao usar dados.
 
-  1.
 ## application\config\databese.php
 
 Configura a conexão com o banco de dados(hostnamo, username, password, database), qual o tipo de banco que será utilizado(dbdriver), o tipos de caracteres utilizados pelo banco(dbcollat), entre outros. Os &quot;Config::&quot; que aparecem na imagem acima estão pegando a informação do config.php que está na pasta principal do projeto.
 
-  1.
 ## application\config\routes.php
 
 Definição das rotas que serão usadas ao acessar recursos no aplicativo.
 
-  1.
 ## application\controller\Appointments.php
 
 Onde é feito o controle, utilizando rotas para outros módulos, verificações de erros, carregamento de variáveis com valores que serão utilizados para consultar, marcar consultas ou deletar consultas.
 
-  1.
 ## application\controller\Backend\_api.php
 
 Nessa classe, o calendário é montado e tratado, com métodos para fazer ou chamar as consultas e mostrá-las em tela, inserção de filtros de pesquisa, tratamento de e-mail´s, tratamento de usuários, consultas, médicos, etc.
 
-  1.
 ## application\controller\Backend.php
 
 Inicia as variáveis que serão usadas na aplicação e define seus valores de acordo com valores pré-definidos, permite alteração de acesso do usuário pelo administrador, quais variáveis serão acessadas e mostradas em cada tipo de acesso na aplicação e configurações adicionais para administradores.
 
-  1.
 ## application\controller\Consents.php
 
 Salva o consentimento do usuário usando seu IP e id em um arquivo JSON.
 
-  1.
 ## application\controller\Console.php
 
 Configura comando para utilizar o PHP console, possui a instalação, os primeiros dados a serem colocados no banco, backups e ativação ou desativação de sincronização do Google.
 
-1.
 # Implementações futuras
 
 Aqui estão algumas sugestões de implementações que podem contribuir para o desenvolvimento e polimento do projeto.
