@@ -16,8 +16,6 @@ Gabriel Helko MEYER
 
 Jéssica Yohana Otto
 
-**Índice**
-
 # Introdução
 
 O Projeto de Extensão: Estúdio de Desenvolvimento de Softwares e Jogos é sobre como podemos facilitar e padronizar o agendamento de consultas de uma Clínica Escola usando um software web com extensão mobile. O projeto ajuda a cadastrar consultas, pacientes, médicos, consultórios, onde pode ter mais de uma sala de atendimento, auxilia no cadastro de triagens, o software também auxilia na consulta a hora marcada, enviando e-mail ou WhatsApp ao paciente, ao prontuário do paciente, ao relatório de cada consulta, administrar as salas de atendimento, quais estão livres e em quais horários estão livres, os médicos disponíveis em cada horário, alterar o horário da consulta do paciente, assim como cancelar a consulta.
